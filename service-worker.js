@@ -1,6 +1,8 @@
-const CACHE_NAME = 'nachtschicht-v1';
+const CACHE_NAME = 'nachtschicht-v2';
 const FILES = [
   './index.html',
+  './pm-kit.js',
+  './pm-setup.js',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
